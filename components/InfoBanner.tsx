@@ -17,7 +17,7 @@ export default function InfoBanner() {
                   Início
                 </span>
                 <span className="text-white font-bold text-sm md:text-base whitespace-nowrap">
-                  16 de Novembro, 2026
+                  11 de Janeiro, 2027
                 </span>
               </div>
             </div>
